@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Trimify",
+    "slug": "trimify",
+    "scheme": "trimify",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#fbf8f3" } },
+    "web": { "bundler": "metro" }
+  }
+}

@@ -1,0 +1,168 @@
+@import '../../../packages/design-tokens/tokens.css';
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--trimify-surface);
+  color: var(--trimify-ink);
+  font-family: var(--font-body);
+}
+
+.page-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(2rem, 8vw, 8rem);
+}
+
+.content-shell {
+  width: min(100%, 76rem);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 5rem);
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 3rem;
+  color: var(--trimify-brand);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-title {
+  max-width: 15ch;
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(2.8rem, 7vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.search-form {
+  display: grid;
+  max-width: 52rem;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.search-form label {
+  display: grid;
+  gap: 0.5rem;
+  color: var(--trimify-ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.search-form input {
+  min-width: 0;
+  border: 1px solid #c7d0ca;
+  border-radius: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: white;
+  font: inherit;
+}
+
+.empty-state {
+  max-width: 52rem;
+  border: 1px solid #e0e6e1;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: white;
+}
+
+.empty-state h2,
+.plan-card h2 {
+  margin-top: 0;
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.plan-card {
+  border: 1px solid #e0e6e1;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  background: white;
+}
+
+.plan-price {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.plan-price span {
+  color: var(--trimify-muted);
+  font-size: 1rem;
+  font-weight: 400;
+}
+.plan-annual,
+.plan-note {
+  color: var(--trimify-muted);
+}
+
+@media (max-width: 700px) {
+  .search-form,
+  .plan-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.eyebrow {
+  color: var(--trimify-brand);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 12ch;
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(3rem, 9vw, 6.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.06em;
+}
+
+.intro {
+  max-width: 34rem;
+  color: var(--trimify-muted);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.button {
+  border-radius: 999px;
+  padding: 0.85rem 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.button-primary {
+  background: var(--trimify-brand);
+  color: white;
+}
+.button-secondary {
+  border: 1px solid #c7d0ca;
+  color: var(--trimify-brand);
+}

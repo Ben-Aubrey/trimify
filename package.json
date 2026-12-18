@@ -1,0 +1,32 @@
+{
+  "name": "trimify",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trimify salon booking and management platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "convex"
+  ],
+  "engines": {
+    "node": ">=22.13.0",
+    "npm": ">=10.9.0"
+  },
+  "scripts": {
+    "dev:web": "npm run dev --workspace @trimify/web",
+    "dev:mobile": "npm run start --workspace @trimify/mobile",
+    "dev:convex": "convex dev",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build:web": "npm run build --workspace @trimify/web",
+    "build:mobile": "npm run export --workspace @trimify/mobile"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^16.5.0",
+    "prettier": "^3.6.2"
+  }
+}
